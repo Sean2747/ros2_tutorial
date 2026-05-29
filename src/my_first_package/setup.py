@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
 	"hello_node = my_first_package.hello_node:main",
+	"hello_subscriber = my_first_package.hello_subscriber:main",
         ],
     },
 )
